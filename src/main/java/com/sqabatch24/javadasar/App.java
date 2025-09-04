@@ -18,5 +18,9 @@ public class App {// tipe data class (class) tipe data yang akan digunakna untuk
 
         String message = "Ayam\ndulu,\ttelur \bdulu?"; // escape karakter (\n,\t,\b)
         System.out.println(message);
+
+        Mobile mobil = new Mobile();// mobil = objek
+        mobil.harga = 1000000;
+        mobil.merek = "rc";
     }
 }
