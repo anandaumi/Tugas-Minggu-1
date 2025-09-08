@@ -1,16 +1,17 @@
 package com.sqabatch24.javadasar;
 
-/**
- * Hello world!
- *
- */
 public class App {
     public static void main( String[] args ){
         byte umur = 24;
-        short data = 32000;
-        int dataInt = 2_000_000;
-        long dataLong = 1_000_000_000;
-        float dataFloat = 3.14f; //-3.4 x 10^38
+        System.out.println(umur);
+        short data = umur;
+        System.out.println(data);
+        int dataInt = data;
+        System.out.println(dataInt);
+        long dataLong = dataInt;
+        System.out.println(dataLong);
+        float dataFloat = dataLong;
+
         double dataDouble = 3.14;
     }
 }
